@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Auto Call Blocker</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_rules">Prefixes</string>
+    <string name="nav_history">History</string>
+
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_not_granted">Not granted</string>
+    <string name="status_not_available">Not available</string>
+
+    <string name="home_title">Auto Call Blocker</string>
+    <string name="home_subtitle">Block unwanted calls by prefix while keeping your default Phone app.</string>
+    <string name="home_screening_status">Call screening status</string>
+    <string name="home_manage_screening">Manage call screening</string>
+    <string name="home_role_unavailable">Call screening role is not available on this device/Android version.</string>
+    <string name="home_contacts_permission">Contacts permission</string>
+    <string name="home_grant_contacts">Grant contacts permission</string>
+    <string name="home_blocking_rules">Blocking rules</string>
+    <string name="home_active_prefixes">%1$d active prefix(es)</string>
+    <string name="home_blocked_calls">Blocked calls</string>
+    <string name="home_blocked_records">%1$d record(s)</string>
+    <string name="home_manage_prefixes">Manage prefixes</string>
+    <string name="home_allow_saved_contacts">Allow saved contacts even if prefix matches</string>
+    <string name="home_allow_saved_contacts_hint">When off, any number matching a prefix is blocked (including saved contacts).</string>
+    <string name="home_view_history">View blocked history</string>
+
+    <string name="rules_title">Blocking prefixes</string>
+    <string name="rules_hint">Enter a numeric prefix (example: 0296)</string>
+    <string name="rules_add">Add prefix</string>
+    <string name="rules_remove">Remove</string>
+    <string name="rules_empty">No blocking prefixes configured. Add a prefix to start blocking matching calls.</string>
+    <string name="rules_error_empty">Prefix cannot be empty.</string>
+    <string name="rules_error_invalid">Prefix is invalid. Use digits only (spaces/dashes are allowed in input).</string>
+    <string name="rules_error_duplicate">This prefix already exists.</string>
+    <string name="rules_added">Prefix added.</string>
+
+    <string name="history_title">Blocked call history</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_confirm_title">Clear blocked history?</string>
+    <string name="history_clear_confirm_message">This will permanently delete all blocked-call records stored by this app. This cannot be undone.</string>
+    <string name="history_clear_confirm_action">Clear</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_empty">No blocked calls yet.</string>
+    <string name="history_matched_prefix">Matched prefix: %1$s</string>
+    <string name="history_unknown_number">Unknown number</string>
+</resources>
