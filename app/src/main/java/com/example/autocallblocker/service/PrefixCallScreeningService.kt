@@ -104,12 +104,14 @@ class PrefixCallScreeningService : CallScreeningService() {
         }
 
         val evaluator = EvaluateIncomingCallUseCase()
-        return evaluator.execute(
+        val decision = evaluator.execute(
             phoneNumber = rawNumber,
             isSavedContact = isSavedContact,
             configuredPrefixes = prefixes,
             allowSavedContacts = allowSavedContacts
         )
+        Log.d(TAG, "Screening decision=$decision allowSavedContacts=$allowSavedContacts")
+        return decision
     }
 
     private fun persistBlockedCallAsync(rawNumber: String?, matchedPrefix: String) {

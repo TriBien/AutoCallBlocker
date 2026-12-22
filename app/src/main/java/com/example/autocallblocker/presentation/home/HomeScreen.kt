@@ -140,6 +140,18 @@ fun HomeScreen(
                         )
                     }
                 }
+                if (!state.allowSavedContacts && !state.hasContactsPermission) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        text = stringResource(R.string.home_saved_contacts_need_permission),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error
+                    )
+                    Spacer(Modifier.height(6.dp))
+                    OutlinedButton(onClick = onGrantContacts, modifier = Modifier.fillMaxWidth()) {
+                        Text(stringResource(R.string.home_grant_contacts))
+                    }
+                }
                 Spacer(Modifier.height(8.dp))
                 OutlinedButton(onClick = onManagePrefixes, modifier = Modifier.fillMaxWidth()) {
                     Text(stringResource(R.string.home_manage_prefixes))

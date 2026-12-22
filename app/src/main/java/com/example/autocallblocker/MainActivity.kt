@@ -216,7 +216,14 @@ fun AutoCallBlockerAppRoot() {
                             restoreState = true
                         }
                     },
-                    onAllowSavedContactsChanged = homeViewModel::setAllowSavedContacts
+                    onAllowSavedContactsChanged = { enabled ->
+                        homeViewModel.setAllowSavedContacts(enabled)
+                        // Android Telecom does not pass calls from saved contacts to the
+                        // CallScreeningService unless READ_CONTACTS is granted.
+                        if (!enabled && !homeState.hasContactsPermission) {
+                            requestContacts()
+                        }
+                    }
                 )
             }
             composable(Dest.Rules.route) {

@@ -25,6 +25,7 @@
     <string name="home_manage_prefixes">Manage prefixes</string>
     <string name="home_allow_saved_contacts">Allow saved contacts even if prefix matches</string>
     <string name="home_allow_saved_contacts_hint">When off, any number matching a prefix is blocked (including saved contacts).</string>
+    <string name="home_saved_contacts_need_permission">Android needs Contacts permission to screen calls from saved contacts. Grant permission to block saved contacts.</string>
     <string name="home_view_history">View blocked history</string>
 
     <string name="rules_title">Blocking prefixes</string>

@@ -10,7 +10,7 @@ Auto Call Blocker is a native Android app (Kotlin + Jetpack Compose) that reject
 
 ## Key Business Rules
 
-1. **Saved contacts are always allowed** (highest priority), even if the number matches a blocked prefix.
+1. **Saved contacts are allowed by default** when "Allow saved contacts even if prefix matches" is checked (the default). When unchecked, prefix rules apply to saved contacts too. Android Telecom only delivers saved-contact calls to the screening service if `READ_CONTACTS` is granted, so that permission is required to block saved contacts.
 2. **Hidden/unavailable/invalid caller IDs are allowed** (fail open).
 3. **Contact lookup failures must fail open** (never reject because lookup errored).
 4. **No network access**. All decisions and storage are local.

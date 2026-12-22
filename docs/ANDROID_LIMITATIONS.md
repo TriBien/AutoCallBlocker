@@ -18,12 +18,13 @@ It does **not** guarantee that a rejected call will be removed from the system P
 
 Android may not deliver every call to third-party screening services (for example emergency-related or system-managed cases). The app can only decide on calls that Android delivers to it.
 
-## 4. Contact Whitelist Depends on Accessible Contact Data
+## 4. Saved Contacts and `READ_CONTACTS`
 
-The app checks saved contacts using `ContactsContract.PhoneLookup` and `READ_CONTACTS`.
+Android Telecom **does not pass calls from saved contacts** to a third-party `CallScreeningService` unless the app holds `READ_CONTACTS`.
 
-- If permission is not granted, or contact lookup fails, the app **fails open** (allows the call) to avoid blocking a saved contact.
-- This means blocking may be less aggressive when contact verification is unavailable.
+- To screen saved-contact calls at all (including blocking them when "Allow saved contacts even if prefix matches" is unchecked), the user must grant `READ_CONTACTS`.
+- When saved-contact bypass is enabled (default) and permission is missing or contact lookup fails, the app **fails open** (allows the call) to avoid blocking a saved contact.
+- When saved-contact bypass is disabled and permission is granted, the app skips contact lookup and applies prefix rules to every call Android delivers.
 
 ## 5. Number Normalization Is Conservative
 
